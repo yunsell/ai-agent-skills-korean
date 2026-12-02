@@ -1,6 +1,31 @@
 {
-  "latest": "004",
+  "latest": "005",
   "issues": [
+    {
+      "id": "005",
+      "date": "2026-12-02",
+      "topics": ["skills", "mcp", "harness"],
+      "title": {
+        "ko": "팀의 스킬 복원과 에이전트 결과를 점검하는 법",
+        "en": "Verify skill restores and agent outputs"
+      },
+      "summary": {
+        "ko": [
+          "Skills CLI 1.10.0은 조건에 맞는 Git 항목의 누락된 커밋을 기록합니다. 잠금 파일 변경은 PR에서 검토하고 CI에서 고정 복원하세요.",
+          "Claude와 Claude Code가 Skills over MCP 공개 베타를 시작했습니다. 지원되는 대화형 세션에서 읽기 전용 작업으로 확인하세요.",
+          "Deep Agents 0.7.44는 설정을 켜면 모든 도구가 반환한 인라인 미디어를 분리 저장합니다. 실행 기록의 참조와 이미지 재열기를 확인하세요."
+        ],
+        "en": [
+          "Skills CLI 1.10.0 fills in missing Git commit pins for eligible entries. Review the lockfile diff before using frozen restore in CI.",
+          "Claude and Claude Code now offer a Skills over MCP public beta. Try a read-only workflow in a supported interactive session.",
+          "Deep Agents 0.7.44 can offload inline media from any tool. Check that the run record keeps a reference and reviewers can reopen the image."
+        ]
+      },
+      "files": {
+        "ko": "2026-12-02.md",
+        "en": "2026-12-02.en.md"
+      }
+    },
     {
       "id": "004",
       "date": "2026-11-23",

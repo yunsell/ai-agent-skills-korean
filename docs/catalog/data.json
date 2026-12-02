@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "catalog/README.md + catalog/README.en.md",
-  "reviewScope": "Baseline docs review 2026-10-12; selected release notes reviewed 2026-11-23. Not all resources execution-tested.",
+  "reviewScope": "Baseline docs review 2026-10-12; selected release notes reviewed 2026-12-02. Not all resources execution-tested.",
   "categories": [
     {
       "id": "skills",

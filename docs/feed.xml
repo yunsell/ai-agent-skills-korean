@@ -7,6 +7,13 @@
     <language>ko</language>
     <atom:link href="https://yunsell.github.io/ai-agent-skills-korean/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>005 · 팀의 스킬 복원과 에이전트 결과를 점검하는 법</title>
+      <link>https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-02.md</link>
+      <guid isPermaLink="true">https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-02.md</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Skills CLI 1.10.0은 조건에 맞는 Git 항목의 누락된 커밋을 기록합니다. 잠금 파일 변경은 PR에서 검토하고 CI에서 고정 복원하세요.&lt;/li&gt;&lt;li&gt;Claude와 Claude Code가 Skills over MCP 공개 베타를 시작했습니다. 지원되는 대화형 세션에서 읽기 전용 작업으로 확인하세요.&lt;/li&gt;&lt;li&gt;Deep Agents 0.7.44는 설정을 켜면 모든 도구가 반환한 인라인 미디어를 분리 저장합니다. 실행 기록의 참조와 이미지 재열기를 확인하세요.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
       <title>004 · 같은 스킬을 복원하고 변경 명세를 검토하는 법</title>
       <link>https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-11-23.md</link>
       <guid isPermaLink="true">https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-11-23.md</guid>

@@ -8,7 +8,7 @@ AI 에이전트를 사용할 때 유용한 스킬, MCP 서버, 플러그인, 개
 
 이 문서에서는 전체 항목을 접지 않은 세로 목록으로 읽을 수 있습니다. [실제 개편 사례와 검증 결과](../guides/cases/catalog-design.md)
 
-기본 자료 문서 확인 **2026-10-12** · 일부 릴리스 문서 확인 **2026-11-23**. [최신 브리핑](../newsletter/2026-11-23.md)
+기본 자료 문서 확인 **2026-10-12** · 일부 릴리스 문서 확인 **2026-12-02**. [최신 브리핑](../newsletter/2026-12-02.md)
 
 ## 지금 어떤 작업을 하나요?
 
@@ -494,7 +494,7 @@ AI 에이전트를 사용할 때 유용한 스킬, MCP 서버, 플러그인, 개
 
 **카탈로그 추가 · 2026-11-11:** [Fetch MCP 2026.11.4](../newsletter/2026-11-11.md#mcp)는 기존 레퍼런스 구현입니다. 호스트 허용 목록 시험 방법과 한계는 최신호에 정리했습니다.
 
-**Chrome DevTools MCP 문서 확인 · 2026-11-23.** [1.13.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.13.0)은 페이지 단위 네트워크 모의 응답과 로그포인트를 추가했습니다. 시험 페이지에서 모의 API 응답에 따른 화면 상태를 확인할 수 있습니다.
+**Chrome DevTools MCP 문서 확인 · 2026-12-02.** [1.14.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.14.0)은 서비스 워커의 네트워크 요청과 `get_css_styles`의 계산된 스타일 표시를 추가했습니다. 캐시 응답과 CSS 차이를 점검할 때 사용하세요.
 
 **Chrome DevTools MCP 문서 확인 · 2026-11-11:** [1.12.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.12.0)(한국 시간 2026-10-22 공개)은 브라우저에 연결하지 않고 저장된 힙 스냅샷을 분석할 수 있습니다. 민감하지 않은 시험 자료를 쓰세요. 1.11.0 녹화 변경은 [002호](../newsletter/2026-10-19.md#mcp)를 참고하세요. 실행 검증은 하지 않았습니다.
 
@@ -510,13 +510,15 @@ AI 에이전트를 사용할 때 유용한 스킬, MCP 서버, 플러그인, 개
 
   활용: 원하는 작업을 설명하고 사용할 스킬을 찾을 때
 
-**Skills CLI 문서 확인 · 2026-11-23.** 1.9.0은 설치한 Git 커밋을 프로젝트 락 파일에 기록하고 해당 커밋에서 복원할 수 있습니다. 복원 실습과 `experimental_sync` 이슈는 [004호](../newsletter/2026-11-23.md#skills)를 참고하세요.
+**Skills CLI 문서 확인 · 2026-12-02.** [005호](../newsletter/2026-12-02.md#skills)에서 1.9.1의 잠금 복원 수정, 1.10.0의 빠진 커밋 기록, 대화형 실행과 CI의 승인 차이를 정리했습니다.
 
 - **[OpenSpec](https://github.com/Fission-AI/OpenSpec) · 명세 기반 개발**
 
   제공: 변경 제안·명세·구현 작업 관리. 2.1.1은 CLI 패키지에 포함된 스킬 설치
 
   활용: 코딩 에이전트가 구현에 착수하기 전에 범위와 완료 조건을 합의할 때
+
+**OpenSpec 문서 확인 · 2026-12-02.** [2.2.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.2.0)은 요청에 맞는 작업 스킬을 선택하는 기능을 추가했습니다. `/openspec`(Codex에서는 `$openspec`)에서 변경 상태를 물을 수 있습니다.
 
 - **[agent-browser](https://github.com/vercel-labs/agent-browser) · 브라우저 CLI**
 
@@ -636,7 +638,7 @@ Scanner는 CPython 3.11–3.14가 필요합니다. 2.2.0 사용자는 [2.2.1 보
 
 **추가 문서 확인 · 2026-11-11:** [Deep Agents SDK 0.7.33–0.7.35](../newsletter/2026-11-11.md#harness)는 기본 모델 거부 처리를 변경하고 캐시 접두사·심볼릭 링크 표시를 수정했습니다. 성공·거부·시간 초과를 각각 시험하세요.
 
-**SDK 릴리스 문서 확인 · 2026-11-23.** [Deep Agents 0.7.41](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.41)은 메시지 채널 처리를 수정했습니다. 메시지 변경분을 사용하는 워크플로라면 시험 환경에서 순서와 최종 내용을 확인하세요.
+**SDK 릴리스 문서 확인 · 2026-12-02.** [Deep Agents 0.7.44](../newsletter/2026-12-02.md#harness)는 바이너리 분리 저장을 켜면 모든 도구가 반환한 인라인 미디어를 분리합니다.
 
 <a id="frameworks"></a>
 
@@ -762,6 +764,8 @@ Scanner는 CPython 3.11–3.14가 필요합니다. 2.2.0 사용자는 [2.2.1 보
   제공: MCP Resources를 통한 스킬 탐색·조회와 파일별 해시 검증 규격
 
   활용: 원격 스킬 연동을 설계하고 클라이언트의 v0.1.0 베타 지원을 확인할 때
+
+**호스트 문서 확인 · 2026-12-02.** Claude와 Claude Code에서 공개 베타를 제공합니다. [005호](../newsletter/2026-12-02.md#mcp)에서 서버 제공 스킬의 지원 환경과 로컬 스킬과의 차이를 확인할 수 있습니다.
 
 **규격 문서:** [Agent Skills](https://agentskills.io/specification) — 스킬의 구조와 작성 형식.
 

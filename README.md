@@ -8,11 +8,11 @@ AI 에이전트에 쓰는 스킬, MCP 서버, 하네스와 실무 도구를 모�
 
 ## 최신 소식
 
-**2026-11-23 · 004호** · [같은 스킬을 복원하고 변경 명세를 검토하는 법](newsletter/2026-11-23.md)
+**2026-12-02 · 005호** · [팀의 스킬 복원과 에이전트 결과를 점검하는 법](newsletter/2026-12-02.md)
 
-- [Skills CLI 1.9.0](newsletter/2026-11-23.md#skills) · 같은 커밋에서 스킬 복원
-- [MCP Skills 베타](newsletter/2026-11-23.md#mcp) · 원격 스킬 파일 검증
-- [OpenSpec 2.1.1](newsletter/2026-11-23.md#harness) · 스킬 오프라인 설치
+- [Skills CLI 1.10.0](newsletter/2026-12-02.md#skills) · 빠진 Git 잠금 커밋 기록
+- [Claude MCP 스킬](newsletter/2026-12-02.md#mcp) · 서버 제공 스킬 공개 베타
+- [Deep Agents 0.7.44](newsletter/2026-12-02.md#harness) · 도구 스크린샷 분리 저장
 
 <a id="resources"></a>
 

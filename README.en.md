@@ -8,11 +8,11 @@ Skills, MCP servers, harnesses, and practical tools for working with AI agents.
 
 ## Latest news
 
-**2026-11-23 · Issue 004** · [Restore the same skills and review change specs](newsletter/2026-11-23.en.md)
+**2026-12-02 · Issue 005** · [Verify skill restores and agent outputs](newsletter/2026-12-02.en.md)
 
-- [Skills CLI 1.9.0](newsletter/2026-11-23.en.md#skills) · Restore skills from the same commit
-- [MCP Skills beta](newsletter/2026-11-23.en.md#mcp) · Verify remote skill files
-- [OpenSpec 2.1.1](newsletter/2026-11-23.en.md#harness) · Install skills offline
+- [Skills CLI 1.10.0](newsletter/2026-12-02.en.md#skills) · Fill in missing Git commit pins
+- [Claude MCP skills](newsletter/2026-12-02.en.md#mcp) · Public beta for server-provided skills
+- [Deep Agents 0.7.44](newsletter/2026-12-02.en.md#harness) · Store tool screenshots separately
 
 <a id="resources"></a>
 

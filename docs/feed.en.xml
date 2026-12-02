@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://yunsell.github.io/ai-agent-skills-korean/feed.en.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>005 · Verify skill restores and agent outputs</title>
+      <link>https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-02.en.md</link>
+      <guid isPermaLink="true">https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-02.en.md</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Skills CLI 1.10.0 fills in missing Git commit pins for eligible entries. Review the lockfile diff before using frozen restore in CI.&lt;/li&gt;&lt;li&gt;Claude and Claude Code now offer a Skills over MCP public beta. Try a read-only workflow in a supported interactive session.&lt;/li&gt;&lt;li&gt;Deep Agents 0.7.44 can offload inline media from any tool. Check that the run record keeps a reference and reviewers can reopen the image.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
       <title>004 · Restore the same skills and review change specs</title>
       <link>https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-11-23.en.md</link>
       <guid isPermaLink="true">https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-11-23.en.md</guid>
