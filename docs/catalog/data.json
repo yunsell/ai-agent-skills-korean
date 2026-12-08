@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "catalog/README.md + catalog/README.en.md",
-  "reviewScope": "Baseline docs review 2026-10-12; selected release notes reviewed 2026-12-02. Not all resources execution-tested.",
+  "reviewScope": "Baseline docs review 2026-10-12; selected release notes reviewed 2026-12-08. Not all resources execution-tested.",
   "categories": [
     {
       "id": "skills",
@@ -714,6 +714,23 @@
       }
     },
     {
+      "id": "plugins-f142c2bdfb",
+      "category": "plugins",
+      "url": "https://github.com/openartifactsai/open-artifacts",
+      "ko": {
+        "name": "Open Artifacts",
+        "use": "편집 가능한 디자인 산출물",
+        "offer": "에이전트가 만든 UI 시안과 슬라이드를 로컬 파일로 저장하고 편집·코멘트·내보내기 기능을 제공하는 도구와 플러그인",
+        "example": "시안 하나를 팀에서 수정하고 검토 의견과 내보낸 결과를 남길 때"
+      },
+      "en": {
+        "name": "Open Artifacts",
+        "use": "Editable design artifacts",
+        "offer": "Tools and plugins that save agent-created UI mockups and slides as local files for editing, comments, and export",
+        "example": "Review one mockup with a team and retain the feedback and exported result"
+      }
+    },
+    {
       "id": "validation-8273f319c7",
       "category": "validation",
       "url": "https://github.com/cisco-ai-defense/skill-scanner",
@@ -779,6 +796,23 @@
         "use": "Agent orchestration",
         "offer": "Compose tool calls and agent handoffs",
         "example": "Start with a small app that calls tools"
+      }
+    },
+    {
+      "id": "frameworks-fdc98e4e70",
+      "category": "frameworks",
+      "url": "https://github.com/vercel/ai",
+      "ko": {
+        "name": "Vercel AI SDK",
+        "use": "TypeScript 에이전트 개발",
+        "offer": "TypeScript 에이전트 개발 도구와 여러 코딩 에이전트를 연결하는 HarnessAgent 어댑터",
+        "example": "팀이 쓰는 하네스의 세션과 이벤트를 하나의 앱에서 처리할 때"
+      },
+      "en": {
+        "name": "Vercel AI SDK",
+        "use": "TypeScript agent development",
+        "offer": "TypeScript agent development tools and HarnessAgent adapters for existing coding agents",
+        "example": "Handle sessions and events from the harnesses your team uses in one application"
       }
     },
     {
@@ -1034,6 +1068,23 @@
         "use": "Hands-on course",
         "offer": "Build an agent harness without a framework",
         "example": "Learn by implementing tool calls and execution loops"
+      }
+    },
+    {
+      "id": "learning-8ea7b50162",
+      "category": "learning",
+      "url": "https://github.com/microsoft/ai-agents-for-beginners",
+      "ko": {
+        "name": "Microsoft AI Agents for Beginners",
+        "use": "한국어 에이전트 실습",
+        "offer": "에이전트 기본 개념, Microsoft Agent Framework, MCP 예제와 한국어 강의 자료",
+        "example": "필요한 주제를 고르고 코드와 설명을 함께 읽으며 실습할 때"
+      },
+      "en": {
+        "name": "Microsoft AI Agents for Beginners",
+        "use": "Hands-on agent course",
+        "offer": "Agent fundamentals, Microsoft Agent Framework and MCP examples, with Korean course materials",
+        "example": "Pick a topic and work through the code alongside the lesson"
       }
     },
     {

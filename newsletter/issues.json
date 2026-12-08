@@ -1,6 +1,31 @@
 {
-  "latest": "005",
+  "latest": "006",
   "issues": [
+    {
+      "id": "006",
+      "date": "2026-12-08",
+      "topics": ["skills", "mcp", "harness"],
+      "title": {
+        "ko": "팀 스킬 변경은 언제 반영될까?",
+        "en": "When do team skill changes take effect?"
+      },
+      "summary": {
+        "ko": [
+          "n8n Skill Sync는 GitHub 스킬 변경을 검토 대기로 표시합니다. 시험 프로젝트에서 승인 전후에 클라이언트가 쓰는 버전을 비교하세요.",
+          "Skills CLI 1.10.1은 동기화에서 오래된 스킬을 삭제하기 전에 확인합니다. 복사 모드에서 삭제를 거절하고 폴더와 잠금 파일을 점검하세요.",
+          "Deep Agents 0.7.45는 거부된 도구 이미지의 복구를 보완했고, 0.7.46은 서브에이전트의 미들웨어 제외 설정을 수정했습니다."
+        ],
+        "en": [
+          "n8n Skill Sync queues changes to GitHub skills for review. Compare the version a client uses before and after approval in a test project.",
+          "Skills CLI 1.10.1 asks before removing stale skills during sync. In copy mode, decline cleanup and inspect the skill directory and lockfile.",
+          "Deep Agents 0.7.45 improves recovery for rejected tool images, and 0.7.46 fixes inherited middleware exclusions for subagents."
+        ]
+      },
+      "files": {
+        "ko": "2026-12-08.md",
+        "en": "2026-12-08.en.md"
+      }
+    },
     {
       "id": "005",
       "date": "2026-12-02",

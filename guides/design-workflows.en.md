@@ -2,11 +2,11 @@
 
 [Agent Stack Brief](../README.en.md) · [한국어](design-workflows.md) · **English** · [Catalog](../catalog/README.en.md)
 
-Design judgment, design-source access, and component search are different tasks. Choose **one outcome**; you do not need all three tools.
+Choose **one outcome** from design review, source access, component search, or an editable mockup.
 
 **See the result first:** [Executed redesign of this catalog](cases/catalog-design.en.md) · [First connection in your client](client-first-steps.en.md)
 
-[Review a design](#review) · [Implement from Figma](#figma) · [Find components](#components)
+[Review a design](#review) · [Implement from Figma](#figma) · [Find components](#components) · [Make an editable mockup](#artifacts)
 
 <a id="review"></a>
 
@@ -50,10 +50,24 @@ Browse, search, and install registry components. It does not replace design judg
 
 **Done means:** rationale, installation diff, and normal/error/keyboard results. Adding a component does not establish accessibility compliance.
 
+<a id="artifacts"></a>
+
+## 4. Make a mockup teammates can edit
+
+**Resource** · [Open Artifacts](https://github.com/openartifactsai/open-artifacts)
+
+Create one screen as a local artifact so teammates can edit the copy or leave feedback in the editor. Check the repository for setup in your agent and export options for the format you need.
+
+**First request**
+
+> Use this brief to mock up one empty search results screen. Keep the title and guidance editable, and show where a teammate can leave a comment.
+
+**Done means** · An editable local file, one reviewer comment, and an exported copy for review
+
 ## Retain the same evidence
 
 Record screen/audience → brand/functionality to preserve → change scope → normal/empty/error states → small-screen/keyboard results. Check whether the primary action became clearer before adding effects.
 
-**Review scope · 2026-10-19:** primary docs reviewed for all three resources. Not a new installation, Figma/shadcn MCP execution case, or quality ranking.
+**Review scope** · Primary docs reviewed for Impeccable, Figma MCP, and shadcn MCP on 2026-10-19, and for Open Artifacts on 2026-12-08. See the catalog redesign case above for an executed example.
 
 [Frontend quick start](quick-starts.en.md#frontend) · [Browser exercise](web-validation.en.md) · [MCP recovery](mcp-recovery.en.md)

@@ -7,6 +7,13 @@
     <language>ko</language>
     <atom:link href="https://yunsell.github.io/ai-agent-skills-korean/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>006 · 팀 스킬 변경은 언제 반영될까?</title>
+      <link>https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-08.md</link>
+      <guid isPermaLink="true">https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-08.md</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;n8n Skill Sync는 GitHub 스킬 변경을 검토 대기로 표시합니다. 시험 프로젝트에서 승인 전후에 클라이언트가 쓰는 버전을 비교하세요.&lt;/li&gt;&lt;li&gt;Skills CLI 1.10.1은 동기화에서 오래된 스킬을 삭제하기 전에 확인합니다. 복사 모드에서 삭제를 거절하고 폴더와 잠금 파일을 점검하세요.&lt;/li&gt;&lt;li&gt;Deep Agents 0.7.45는 거부된 도구 이미지의 복구를 보완했고, 0.7.46은 서브에이전트의 미들웨어 제외 설정을 수정했습니다.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
       <title>005 · 팀의 스킬 복원과 에이전트 결과를 점검하는 법</title>
       <link>https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-02.md</link>
       <guid isPermaLink="true">https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-02.md</guid>

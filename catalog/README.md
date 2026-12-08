@@ -4,11 +4,11 @@
 
 AI 에이전트를 사용할 때 유용한 스킬, MCP 서버, 플러그인, 개발 도구와 학습 자료를 모았습니다.
 
-**[59개 자료 검색·분류해서 찾기 →](https://yunsell.github.io/ai-agent-skills-korean/catalog/index.html)** · [환경별 첫 단계](../guides/client-first-steps.md)
+**[62개 자료 검색·분류해서 찾기 →](https://yunsell.github.io/ai-agent-skills-korean/catalog/index.html)** · [환경별 첫 단계](../guides/client-first-steps.md)
 
 이 문서에서는 전체 항목을 접지 않은 세로 목록으로 읽을 수 있습니다. [실제 개편 사례와 검증 결과](../guides/cases/catalog-design.md)
 
-기본 자료 문서 확인 **2026-10-12** · 일부 릴리스 문서 확인 **2026-12-02**. [최신 브리핑](../newsletter/2026-12-02.md)
+기본 자료 문서 확인 **2026-10-12** · 일부 릴리스 문서 확인 **2026-12-08**. [최신 브리핑](../newsletter/2026-12-08.md)
 
 ## 지금 어떤 작업을 하나요?
 
@@ -512,6 +512,8 @@ AI 에이전트를 사용할 때 유용한 스킬, MCP 서버, 플러그인, 개
 
 **Skills CLI 문서 확인 · 2026-12-02.** [005호](../newsletter/2026-12-02.md#skills)에서 1.9.1의 잠금 복원 수정, 1.10.0의 빠진 커밋 기록, 대화형 실행과 CI의 승인 차이를 정리했습니다.
 
+**동기화 문서 확인 · 2026-12-08.** [1.10.1](../newsletter/2026-12-08.md#skills)은 대화형 동기화에서 스킬 제거 전 확인 순서와 중첩 Git 스킬 복원을 고쳤습니다.
+
 - **[OpenSpec](https://github.com/Fission-AI/OpenSpec) · 명세 기반 개발**
 
   제공: 변경 제안·명세·구현 작업 관리. 2.1.1은 CLI 패키지에 포함된 스킬 설치
@@ -593,6 +595,13 @@ AI 에이전트를 사용할 때 유용한 스킬, MCP 서버, 플러그인, 개
 
   활용: 기능 변경 뒤 실제 브라우저나 기기에서 회귀 테스트를 만들고 고칠 때
 
+- **[Open Artifacts](https://github.com/openartifactsai/open-artifacts) · 편집 가능한 디자인 산출물**
+
+  제공: 에이전트가 만든 UI 시안과 슬라이드를 로컬 파일로 저장하고 편집·코멘트·내보내기 기능을 제공하는 도구와 플러그인
+
+  활용: 시안 하나를 팀에서 수정하고 검토 의견과 내보낸 결과를 남길 때
+
+**문서 확인 · 2026-12-08.** [0.25.4](https://github.com/openartifactsai/open-artifacts/releases/tag/v0.25.4)는 PowerPoint 내보내기 옵션의 중복 표시를 정리했습니다. [디자인 작업 가이드](../guides/design-workflows.md#artifacts)
 
 플러그인 형식과 설치 방식은 에이전트마다 다릅니다. 프로젝트의 환경별 설치 안내를 확인하세요.
 
@@ -640,6 +649,8 @@ Scanner는 CPython 3.11–3.14가 필요합니다. 2.2.0 사용자는 [2.2.1 보
 
 **SDK 릴리스 문서 확인 · 2026-12-02.** [Deep Agents 0.7.44](../newsletter/2026-12-02.md#harness)는 바이너리 분리 저장을 켜면 모든 도구가 반환한 인라인 미디어를 분리합니다.
 
+**후속 릴리스 문서 확인 · 2026-12-08.** [0.7.45·0.7.46](../newsletter/2026-12-08.md#harness)은 도구 이미지 거부 후 복구와 서브에이전트의 미들웨어 제외 설정 처리를 수정했습니다.
+
 <a id="frameworks"></a>
 
 ## Frameworks & Libraries
@@ -651,6 +662,14 @@ Scanner는 CPython 3.11–3.14가 필요합니다. 2.2.0 사용자는 [2.2.1 보
   제공: 도구 호출과 핸드오프를 코드로 구성
 
   활용: 도구를 호출하는 작은 에이전트 앱부터 시작
+
+- **[Vercel AI SDK](https://github.com/vercel/ai) · TypeScript 에이전트 개발**
+
+  제공: TypeScript 에이전트 개발 도구와 여러 코딩 에이전트를 연결하는 HarnessAgent 어댑터
+
+  활용: 팀이 쓰는 하네스의 세션과 이벤트를 하나의 앱에서 처리할 때
+
+**문서 확인 · 2026-12-08.** [AI SDK 7.1](https://vercel.com/blog/ai-sdk-7-1)은 Cursor·Cline 등 어댑터 다섯 개와 장기 실행을 한 트레이스로 기록하는 기능을 추가했습니다.
 
 - **[LangGraph](https://github.com/langchain-ai/langgraph) · 상태·실행 흐름**
 
@@ -758,6 +777,13 @@ Scanner는 CPython 3.11–3.14가 필요합니다. 2.2.0 사용자는 [2.2.1 보
 
   활용: 도구 호출·실행 루프를 직접 구현하며 학습
 
+- **[Microsoft AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) · 한국어 에이전트 실습**
+
+  제공: 에이전트 기본 개념, Microsoft Agent Framework, MCP 예제와 한국어 강의 자료
+
+  활용: 필요한 주제를 고르고 코드와 설명을 함께 읽으며 실습할 때
+
+**문서 확인 · 2026-12-08.** [12월 7일 개정 기록](https://github.com/microsoft/ai-agents-for-beginners/blob/main/CHANGELOG.md)은 Foundry·Copilot 하네스 예제와 MCP SDK 2.x 실습을 안내합니다. [한국어 학습 가이드](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/ko/STUDY_GUIDE.md)
 
 - **[MCP Skills 확장](https://github.com/modelcontextprotocol/ext-skills) · 베타 규격**
 
@@ -766,6 +792,8 @@ Scanner는 CPython 3.11–3.14가 필요합니다. 2.2.0 사용자는 [2.2.1 보
   활용: 원격 스킬 연동을 설계하고 클라이언트의 v0.1.0 베타 지원을 확인할 때
 
 **호스트 문서 확인 · 2026-12-02.** Claude와 Claude Code에서 공개 베타를 제공합니다. [005호](../newsletter/2026-12-02.md#mcp)에서 서버 제공 스킬의 지원 환경과 로컬 스킬과의 차이를 확인할 수 있습니다.
+
+**배포 흐름 문서 확인 · 2026-12-08.** [006호](../newsletter/2026-12-08.md#mcp)는 n8n에서 GitHub 스킬 변경을 검토하고 MCP 클라이언트가 사용하는 버전을 확인하는 실습을 소개합니다.
 
 **규격 문서:** [Agent Skills](https://agentskills.io/specification) — 스킬의 구조와 작성 형식.
 

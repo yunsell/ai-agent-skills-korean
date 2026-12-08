@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://yunsell.github.io/ai-agent-skills-korean/feed.en.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>006 · When do team skill changes take effect?</title>
+      <link>https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-08.en.md</link>
+      <guid isPermaLink="true">https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-08.en.md</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;n8n Skill Sync queues changes to GitHub skills for review. Compare the version a client uses before and after approval in a test project.&lt;/li&gt;&lt;li&gt;Skills CLI 1.10.1 asks before removing stale skills during sync. In copy mode, decline cleanup and inspect the skill directory and lockfile.&lt;/li&gt;&lt;li&gt;Deep Agents 0.7.45 improves recovery for rejected tool images, and 0.7.46 fixes inherited middleware exclusions for subagents.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
       <title>005 · Verify skill restores and agent outputs</title>
       <link>https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-02.en.md</link>
       <guid isPermaLink="true">https://github.com/yunsell/ai-agent-skills-korean/blob/main/newsletter/2026-12-02.en.md</guid>

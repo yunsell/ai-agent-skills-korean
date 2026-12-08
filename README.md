@@ -8,11 +8,11 @@ AI 에이전트에 쓰는 스킬, MCP 서버, 하네스와 실무 도구를 모�
 
 ## 최신 소식
 
-**2026-12-02 · 005호** · [팀의 스킬 복원과 에이전트 결과를 점검하는 법](newsletter/2026-12-02.md)
+**2026-12-08 · 006호** · [팀 스킬 변경은 언제 반영될까?](newsletter/2026-12-08.md)
 
-- [Skills CLI 1.10.0](newsletter/2026-12-02.md#skills) · 빠진 Git 잠금 커밋 기록
-- [Claude MCP 스킬](newsletter/2026-12-02.md#mcp) · 서버 제공 스킬 공개 베타
-- [Deep Agents 0.7.44](newsletter/2026-12-02.md#harness) · 도구 스크린샷 분리 저장
+- [n8n Skill Sync](newsletter/2026-12-08.md#mcp) · GitHub 스킬 변경 승인 후 적용
+- [Skills CLI 1.10.1](newsletter/2026-12-08.md#skills) · 동기화에서 스킬 삭제 전 확인
+- [Deep Agents 0.7.45–0.7.46](newsletter/2026-12-08.md#harness) · 이미지 복구와 서브에이전트 수정
 
 <a id="resources"></a>
 
@@ -79,7 +79,7 @@ AI 에이전트에 쓰는 스킬, MCP 서버, 하네스와 실무 도구를 모�
 
 <a id="plugins"></a>
 
-### Plugins · 5
+### Plugins · 6
 
 | 자료 | 용도 |
 | --- | --- |
@@ -88,6 +88,7 @@ AI 에이전트에 쓰는 스킬, MCP 서버, 하네스와 실무 도구를 모�
 | [Sentry for AI](https://github.com/getsentry/sentry-for-ai) | 관측 · 운영 디버깅 |
 | [OpenAI Developers Plugin](https://developers.openai.com/learn/developers-codex-plugin) | OpenAI API 개발 |
 | [Momentic Agent Skills](https://github.com/momentic-ai/skills) | 웹 · 모바일 E2E |
+| [Open Artifacts](https://github.com/openartifactsai/open-artifacts) | 편집 가능한 디자인 산출물 |
 
 <a id="validation"></a>
 
@@ -108,11 +109,12 @@ AI 에이전트에 쓰는 스킬, MCP 서버, 하네스와 실무 도구를 모�
 
 <a id="frameworks"></a>
 
-### Frameworks · 8
+### Frameworks · 9
 
 | 자료 | 용도 |
 | --- | --- |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | 에이전트 구성 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | TypeScript 에이전트 개발 |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | 상태 · 실행 흐름 |
 | [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/overview/) | Python · .NET |
 | [Google ADK](https://github.com/google/adk-python) | 개발 · 평가 |
@@ -137,11 +139,12 @@ AI 에이전트에 쓰는 스킬, MCP 서버, 하네스와 실무 도구를 모�
 
 <a id="learning"></a>
 
-### 학습 · 2
+### 학습 · 3
 
 | 자료 | 용도 |
 | --- | --- |
 | [Agent Zero to Hero](https://github.com/KeWang0622/agent-zero-to-hero) | 실습 과정 |
+| [Microsoft AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) | 한국어 에이전트 실습 |
 | [MCP Skills 확장](https://github.com/modelcontextprotocol/ext-skills) | 베타 규격 |
 
 <!-- catalog-tables:end -->

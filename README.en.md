@@ -8,11 +8,11 @@ Skills, MCP servers, harnesses, and practical tools for working with AI agents.
 
 ## Latest news
 
-**2026-12-02 · Issue 005** · [Verify skill restores and agent outputs](newsletter/2026-12-02.en.md)
+**2026-12-08 · Issue 006** · [When do team skill changes take effect?](newsletter/2026-12-08.en.md)
 
-- [Skills CLI 1.10.0](newsletter/2026-12-02.en.md#skills) · Fill in missing Git commit pins
-- [Claude MCP skills](newsletter/2026-12-02.en.md#mcp) · Public beta for server-provided skills
-- [Deep Agents 0.7.44](newsletter/2026-12-02.en.md#harness) · Store tool screenshots separately
+- [n8n Skill Sync](newsletter/2026-12-08.en.md#mcp) · Review a GitHub skill update before applying it
+- [Skills CLI 1.10.1](newsletter/2026-12-08.en.md#skills) · Confirm stale skill cleanup
+- [Deep Agents 0.7.45–0.7.46](newsletter/2026-12-08.en.md#harness) · Image recovery and subagent fixes
 
 <a id="resources"></a>
 
@@ -79,7 +79,7 @@ Skills, MCP servers, harnesses, and practical tools for working with AI agents.
 
 <a id="plugins"></a>
 
-### Plugins · 5
+### Plugins · 6
 
 | Resource | Use |
 | --- | --- |
@@ -88,6 +88,7 @@ Skills, MCP servers, harnesses, and practical tools for working with AI agents.
 | [Sentry for AI](https://github.com/getsentry/sentry-for-ai) | Observability & production debugging |
 | [OpenAI Developers Plugin](https://developers.openai.com/learn/developers-codex-plugin) | OpenAI API development |
 | [Momentic Agent Skills](https://github.com/momentic-ai/skills) | Web & mobile E2E |
+| [Open Artifacts](https://github.com/openartifactsai/open-artifacts) | Editable design artifacts |
 
 <a id="validation"></a>
 
@@ -108,11 +109,12 @@ Skills, MCP servers, harnesses, and practical tools for working with AI agents.
 
 <a id="frameworks"></a>
 
-### Frameworks · 8
+### Frameworks · 9
 
 | Resource | Use |
 | --- | --- |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | Agent orchestration |
+| [Vercel AI SDK](https://github.com/vercel/ai) | TypeScript agent development |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | State & control flow |
 | [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/overview/) | Python & .NET |
 | [Google ADK](https://github.com/google/adk-python) | Development & evaluation |
@@ -137,11 +139,12 @@ Skills, MCP servers, harnesses, and practical tools for working with AI agents.
 
 <a id="learning"></a>
 
-### Learning · 2
+### Learning · 3
 
 | Resource | Use |
 | --- | --- |
 | [Agent Zero to Hero](https://github.com/KeWang0622/agent-zero-to-hero) | Hands-on course |
+| [Microsoft AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) | Hands-on agent course |
 | [MCP Skills extension](https://github.com/modelcontextprotocol/ext-skills) | Beta specification |
 
 <!-- catalog-tables:end -->

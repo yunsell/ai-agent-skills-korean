@@ -4,11 +4,11 @@
 
 A curated collection of skills, MCP servers, plugins, frameworks, and learning resources for working with AI agents.
 
-**[Search and filter 59 resources →](https://yunsell.github.io/ai-agent-skills-korean/catalog/en.html)** · [Client first steps](../guides/client-first-steps.en.md)
+**[Search and filter 62 resources →](https://yunsell.github.io/ai-agent-skills-korean/catalog/en.html)** · [Client first steps](../guides/client-first-steps.en.md)
 
 All entries remain visible as a vertical list in this document. [Executed redesign case and results](../guides/cases/catalog-design.en.md)
 
-Core documentation reviewed **2026-10-12**; selected release notes reviewed **2026-12-02**. [Latest briefing](../newsletter/2026-12-02.en.md).
+Core documentation reviewed **2026-10-12**. Selected release notes reviewed **2026-12-08**. [Latest briefing](../newsletter/2026-12-08.en.md).
 
 ## What are you working on?
 
@@ -512,6 +512,8 @@ Find skills and connect tools to your agent workflow.
 
 **Skills CLI docs review · 2026-12-02.** [Issue 005](../newsletter/2026-12-02.en.md#skills) covers the 1.9.1 frozen-sync fix, missing commit pins in 1.10.0, and how approvals differ in interactive runs and CI.
 
+**Sync docs review · 2026-12-08.** [1.10.1](../newsletter/2026-12-08.en.md#skills) fixes confirmation before removal during interactive sync and restores skills from nested Git paths.
+
 - **[OpenSpec](https://github.com/Fission-AI/OpenSpec) · Spec-driven development**
 
   Offers: Organize a change proposal, specs, and implementation tasks. Version 2.1.1 installs skills bundled with the CLI.
@@ -593,6 +595,13 @@ Install bundled skills and workflows.
 
   Use it for: Create and repair regression tests on a real browser or device after a feature change
 
+- **[Open Artifacts](https://github.com/openartifactsai/open-artifacts) · Editable design artifacts**
+
+  Offers: Tools and plugins that save agent-created UI mockups and slides as local files for editing, comments, and export
+
+  Use it for: Review one mockup with a team and retain the feedback and exported result
+
+**Docs reviewed · 2026-12-08.** [0.25.4](https://github.com/openartifactsai/open-artifacts/releases/tag/v0.25.4) removes duplicate PowerPoint choices in the export menu. [Design workflow](../guides/design-workflows.en.md#artifacts)
 
 Plugin packaging and installation vary by agent. Check the project's instructions for your environment.
 
@@ -640,6 +649,8 @@ Added from documentation on **2026-10-14**. Review the path-permission fix in [0
 
 **SDK release docs review · 2026-12-02.** [Deep Agents 0.7.44](../newsletter/2026-12-02.en.md#harness) can offload inline media returned by any tool when binary offloading is enabled.
 
+**Follow-up release docs reviewed · 2026-12-08.** [0.7.45 and 0.7.46](../newsletter/2026-12-08.en.md#harness) fix recovery from rejected tool images and middleware exclusions inherited by subagents.
+
 <a id="frameworks"></a>
 
 ## Frameworks & Libraries
@@ -651,6 +662,14 @@ Build agent applications and automation systems.
   Offers: Compose tool calls and agent handoffs
 
   Use it for: Start with a small app that calls tools
+
+- **[Vercel AI SDK](https://github.com/vercel/ai) · TypeScript agent development**
+
+  Offers: TypeScript agent development tools and HarnessAgent adapters for existing coding agents
+
+  Use it for: Handle sessions and events from the harnesses your team uses in one application
+
+**Docs reviewed · 2026-12-08.** [AI SDK 7.1](https://vercel.com/blog/ai-sdk-7-1) adds five harness adapters, including Cursor and Cline, and a single trace for each durable run.
 
 - **[LangGraph](https://github.com/langchain-ai/langgraph) · State & control flow**
 
@@ -758,6 +777,13 @@ Explore implementation principles and specifications.
 
   Use it for: Learn by implementing tool calls and execution loops
 
+- **[Microsoft AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) · Hands-on agent course**
+
+  Offers: Agent fundamentals, Microsoft Agent Framework and MCP examples, with Korean course materials
+
+  Use it for: Pick a topic and work through the code alongside the lesson
+
+**Docs reviewed · 2026-12-08.** The [December 7 changelog](https://github.com/microsoft/ai-agents-for-beginners/blob/main/CHANGELOG.md) covers Foundry and Copilot harness examples and an exercise using MCP SDK 2.x. [Korean study guide](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/ko/STUDY_GUIDE.md)
 
 - **[MCP Skills extension](https://github.com/modelcontextprotocol/ext-skills) · Beta specification**
 
@@ -766,6 +792,8 @@ Explore implementation principles and specifications.
   Use it for: Design a remote skill integration and check whether your client supports the v0.1.0 beta.
 
 **Host docs review · 2026-12-02.** Claude and Claude Code now offer a public beta. [Issue 005](../newsletter/2026-12-02.en.md#mcp) covers supported setups and how server-provided skills differ from local skills.
+
+**Rollout docs reviewed · 2026-12-08.** [Issue 006](../newsletter/2026-12-08.en.md#mcp) includes an exercise for reviewing a GitHub skill update in n8n and checking which version an MCP client uses.
 
 **Specification:** [Agent Skills](https://agentskills.io/specification) — the structure and format of a skill.
 
