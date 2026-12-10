@@ -595,13 +595,13 @@ Install bundled skills and workflows.
 
   Use it for: Create and repair regression tests on a real browser or device after a feature change
 
-- **[Open Artifacts](https://github.com/openartifactsai/open-artifacts) · Editable design artifacts**
+- **[Open Artifacts](https://open-artifacts.ai/docs/overview/) · Editable design artifacts**
 
   Offers: Tools and plugins that save agent-created UI mockups and slides as local files for editing, comments, and export
 
   Use it for: Review one mockup with a team and retain the feedback and exported result
 
-**Docs reviewed · 2026-12-08.** [0.25.4](https://github.com/openartifactsai/open-artifacts/releases/tag/v0.25.4) removes duplicate PowerPoint choices in the export menu. [Design workflow](../guides/design-workflows.en.md#artifacts)
+**Source link checked · 2026-12-10.** See the [official installation guide](https://open-artifacts.ai/install/) for setup by agent. [Design workflow](../guides/design-workflows.en.md#artifacts)
 
 Plugin packaging and installation vary by agent. Check the project's instructions for your environment.
 

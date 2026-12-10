@@ -595,13 +595,13 @@ AI 에이전트를 사용할 때 유용한 스킬, MCP 서버, 플러그인, 개
 
   활용: 기능 변경 뒤 실제 브라우저나 기기에서 회귀 테스트를 만들고 고칠 때
 
-- **[Open Artifacts](https://github.com/openartifactsai/open-artifacts) · 편집 가능한 디자인 산출물**
+- **[Open Artifacts](https://open-artifacts.ai/docs/overview/) · 편집 가능한 디자인 산출물**
 
   제공: 에이전트가 만든 UI 시안과 슬라이드를 로컬 파일로 저장하고 편집·코멘트·내보내기 기능을 제공하는 도구와 플러그인
 
   활용: 시안 하나를 팀에서 수정하고 검토 의견과 내보낸 결과를 남길 때
 
-**문서 확인 · 2026-12-08.** [0.25.4](https://github.com/openartifactsai/open-artifacts/releases/tag/v0.25.4)는 PowerPoint 내보내기 옵션의 중복 표시를 정리했습니다. [디자인 작업 가이드](../guides/design-workflows.md#artifacts)
+**원본 링크 확인 · 2026-12-10.** 에이전트별 연결 방식은 [공식 설치 안내](https://open-artifacts.ai/install/)를 참고하세요. [디자인 작업 가이드](../guides/design-workflows.md#artifacts)
 
 플러그인 형식과 설치 방식은 에이전트마다 다릅니다. 프로젝트의 환경별 설치 안내를 확인하세요.
 

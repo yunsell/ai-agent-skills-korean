@@ -100,7 +100,7 @@ AI 에이전트에 쓰는 스킬, MCP 서버, 하네스와 실무 도구를 모�
 | [Sentry for AI](https://github.com/getsentry/sentry-for-ai) | 관측 · 운영 디버깅 |
 | [OpenAI Developers Plugin](https://developers.openai.com/learn/developers-codex-plugin) | OpenAI API 개발 |
 | [Momentic Agent Skills](https://github.com/momentic-ai/skills) | 웹 · 모바일 E2E |
-| [Open Artifacts](https://github.com/openartifactsai/open-artifacts) | 편집 가능한 디자인 산출물 |
+| [Open Artifacts](https://open-artifacts.ai/docs/overview/) | 편집 가능한 디자인 산출물 |
 
 <a id="validation"></a>
 

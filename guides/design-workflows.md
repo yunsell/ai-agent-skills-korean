@@ -54,7 +54,7 @@
 
 ## 4. 팀원이 직접 수정할 수 있는 시안이 필요해요
 
-**자료** · [Open Artifacts](https://github.com/openartifactsai/open-artifacts)
+**자료** · [Open Artifacts](https://open-artifacts.ai/docs/overview/)
 
 한 화면의 시안을 로컬 산출물로 만들고, 팀원이 편집기에서 문구를 바꾸거나 의견을 남길 수 있습니다. 사용하는 에이전트의 연결 방법과 원하는 형식의 내보내기 옵션을 원본에서 확인하세요.
 

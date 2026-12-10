@@ -100,7 +100,7 @@ Skills, MCP servers, harnesses, and practical tools for working with AI agents.
 | [Sentry for AI](https://github.com/getsentry/sentry-for-ai) | Observability & production debugging |
 | [OpenAI Developers Plugin](https://developers.openai.com/learn/developers-codex-plugin) | OpenAI API development |
 | [Momentic Agent Skills](https://github.com/momentic-ai/skills) | Web & mobile E2E |
-| [Open Artifacts](https://github.com/openartifactsai/open-artifacts) | Editable design artifacts |
+| [Open Artifacts](https://open-artifacts.ai/docs/overview/) | Editable design artifacts |
 
 <a id="validation"></a>
 

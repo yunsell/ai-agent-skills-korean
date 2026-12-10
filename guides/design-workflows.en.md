@@ -54,9 +54,9 @@ Browse, search, and install registry components. It does not replace design judg
 
 ## 4. Make a mockup teammates can edit
 
-**Resource** · [Open Artifacts](https://github.com/openartifactsai/open-artifacts)
+**Resource** · [Open Artifacts](https://open-artifacts.ai/docs/overview/)
 
-Create one screen as a local artifact so teammates can edit the copy or leave feedback in the editor. Check the repository for setup in your agent and export options for the format you need.
+Create one screen as a local artifact so teammates can edit the copy or leave feedback in the editor. Check the official docs for setup in your agent and the export format you need.
 
 **First request**
 
