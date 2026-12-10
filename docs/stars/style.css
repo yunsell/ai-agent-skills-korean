@@ -1,0 +1,119 @@
+main, .masthead {
+  width: min(100% - 3rem, 58rem);
+}
+
+.intro {
+  padding-block: clamp(1.6rem, 5vw, 3.4rem) 1.4rem;
+}
+
+.intro h1 {
+  margin-block-start: 0;
+}
+
+.report-bar {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  border-block-start: 1px solid var(--ink);
+  padding-block: 1rem;
+}
+
+#status {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.report-date {
+  margin: .2rem 0 0;
+  color: var(--muted);
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+#week-control {
+  min-width: 11rem;
+}
+
+#week-control label {
+  font-size: .875rem;
+}
+
+#rankings {
+  width: 100%;
+  border-collapse: collapse;
+  border-block: 2px solid var(--ink);
+}
+
+#rankings tr {
+  border-block-end: 1px solid var(--line);
+}
+
+#rankings th, #rankings td {
+  padding: .7rem .75rem;
+  text-align: start;
+  vertical-align: top;
+}
+
+#rankings thead th {
+  background: var(--wash);
+  font-size: .875rem;
+}
+
+#rankings th[scope="row"] {
+  font-weight: 550;
+  word-break: normal;
+}
+
+#rankings th[scope="row"] a {
+  color: var(--ink);
+}
+
+#rankings tbody td:first-child {
+  width: 1%;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+#rankings .number {
+  width: 8rem;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+#rankings td.number {
+  white-space: nowrap;
+}
+
+#rankings .positive {
+  color: var(--accent);
+  font-weight: 650;
+}
+
+#coverage {
+  margin-block-start: 1rem;
+}
+
+@media (max-width: 560px) {
+  main, .masthead {
+    width: calc(100% - 2rem);
+  }
+
+  .masthead .routes {
+    column-gap: .75rem;
+    justify-content: flex-end;
+  }
+
+  .masthead .brand {
+    font-size: 1.1rem;
+  }
+
+  #rankings th, #rankings td {
+    padding-inline: .35rem;
+  }
+
+  #rankings .number {
+    width: 1%;
+  }
+}

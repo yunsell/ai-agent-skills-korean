@@ -14,6 +14,18 @@ Skills, MCP servers, harnesses, and practical tools for working with AI agents.
 - [Skills CLI 1.10.1](newsletter/2026-12-08.en.md#skills) · Confirm stale skill cleanup
 - [Deep Agents 0.7.45–0.7.46](newsletter/2026-12-08.en.md#harness) · Image recovery and subagent fixes
 
+<a id="weekly-stars"></a>
+
+<!-- weekly-stars:start -->
+
+## Weekly GitHub stars
+
+Waiting for the first weekly count.
+
+[Full rankings and past weeks](https://yunsell.github.io/ai-agent-skills-korean/stars/en.html)
+
+<!-- weekly-stars:end -->
+
 <a id="resources"></a>
 
 ## Resource catalog

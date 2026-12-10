@@ -135,6 +135,9 @@ const normalized = (file) => [...new Set(links(read(file)).map((link) => {
     if (link.startsWith("https://yunsell.github.io/ai-agent-skills-korean/labs/search.html?lang=")) {
       return link.replace(/\?lang=(ko|en)$/, "?lang=language");
     }
+    if (link === "https://yunsell.github.io/ai-agent-skills-korean/stars/en.html") {
+      return "https://yunsell.github.io/ai-agent-skills-korean/stars/index.html";
+    }
     return link;
   }
   const [destination, fragment] = link.split("#");
@@ -166,7 +169,7 @@ for (const suffix of ["", ".en"]) {
 }
 for (const home of ["README.md", "README.en.md"]) {
   for (const anchor of ["starter-packs", "field-cards", "recent", "skills", "mcp",
-    "tools", "plugins", "validation", "frameworks", "agents", "learning", "contributing"]) {
+    "tools", "plugins", "validation", "frameworks", "agents", "learning", "weekly-stars", "contributing"]) {
     assert(anchors(read(home)).has(anchor), "Legacy README anchor missing: " + anchor);
   }
 }

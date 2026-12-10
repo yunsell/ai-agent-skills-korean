@@ -1,0 +1,66 @@
+name: Count weekly GitHub stars
+
+on:
+  schedule:
+    - cron: '17 21 * * 4'
+      timezone: Asia/Seoul
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/weekly-stars.yml'
+
+permissions: {}
+
+concurrency:
+  group: weekly-stars
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Collect counts and generate the bilingual summaries
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/build-stars.mjs --collect
+          node scripts/build-stars.mjs --check
+          node scripts/check-content.mjs
+      - name: Save the weekly counts
+        run: |
+          git diff --check
+          git add -- README.md README.en.md docs/stars/history.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update weekly GitHub star counts'
+          if ! git push origin HEAD:main; then
+            git pull --rebase origin main
+            node scripts/build-stars.mjs --check
+            node scripts/check-content.mjs
+            git push origin HEAD:main
+          fi
+
+  deploy:
+    needs: collect
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+    with:
+      checkout_ref: main

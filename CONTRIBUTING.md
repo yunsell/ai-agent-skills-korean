@@ -47,6 +47,10 @@
 
 PR 전에 `node scripts/check-content.mjs`, `node scripts/build-brand.mjs --check`, `node scripts/build-feeds.mjs --check`, `node scripts/build-catalog.mjs --check`, `node scripts/test-catalog.mjs`를 실행하세요. GitHub Actions는 구조·원본 링크·Pages 파일 존재·검색 데이터 일치를 점검합니다. 배포 후 실제 Pages URL도 확인하세요. 기존 시각화 지도는 이전 분류의 보조 자료이며 현재 목록의 기준은 카탈로그 두 언어판입니다.
 
+### 주간 GitHub 스타
+
+**Count weekly GitHub stars** 워크플로는 매주 목요일 21:17(한국 시간)에 카탈로그의 GitHub 저장소를 집계합니다. 첫 집계는 기준값으로 쓰고, 직전 주와 비교할 수 있는 저장소는 순증순으로 표시합니다. `docs/stars/history.json`과 두 README의 주간 요약은 이 워크플로에서 갱신합니다. 수동으로 다시 실행하면 같은 주의 성공한 집계를 재사용하고 Pages를 배포합니다. 변경 전 `node scripts/test-stars.mjs`와 `node scripts/build-stars.mjs --check`를 실행하세요.
+
 <a id="english"></a>
 
 ## English
@@ -91,3 +95,7 @@ News tips, resource suggestions, and corrections are welcome. This repository co
 8. After changing a catalog, apply the output of `node scripts/build-catalog.mjs --patch` to update the search data and full tables on both home pages. The bilingual documents in `catalog/` are the source for the full tables. If the resource count changes, update both reader introductions and the expectation in `scripts/test-catalog.mjs`. Follow the [real design case](guides/cases/catalog-design.en.md) for local visual and recovery checks.
 
 Before submitting, run `node scripts/check-content.mjs`, `node scripts/build-brand.mjs --check`, `node scripts/build-feeds.mjs --check`, `node scripts/build-catalog.mjs --check`, and `node scripts/test-catalog.mjs`. GitHub Actions checks structure, upstream links, Pages file existence, and generated search data agreement. Check live Pages URLs after deployment too. The legacy visual map uses earlier categories; the two catalogs are the current resource reference.
+
+### Weekly GitHub stars
+
+The **Count weekly GitHub stars** workflow records the catalog's GitHub repositories on Thursdays at 21:17 Korea time. The first count establishes a baseline. Changes appear for repositories with counts in consecutive weeks. The workflow updates `docs/stars/history.json` and both README summaries. A manual rerun reuses the week's successful count and redeploys Pages. Check changes with `node scripts/test-stars.mjs` and `node scripts/build-stars.mjs --check`.

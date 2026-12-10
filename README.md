@@ -14,6 +14,18 @@ AI 에이전트에 쓰는 스킬, MCP 서버, 하네스와 실무 도구를 모�
 - [Skills CLI 1.10.1](newsletter/2026-12-08.md#skills) · 동기화에서 스킬 삭제 전 확인
 - [Deep Agents 0.7.45–0.7.46](newsletter/2026-12-08.md#harness) · 이미지 복구와 서브에이전트 수정
 
+<a id="weekly-stars"></a>
+
+<!-- weekly-stars:start -->
+
+## 주간 GitHub 스타
+
+첫 주간 집계를 기다리고 있습니다.
+
+[전체 순위와 지난 주 기록](https://yunsell.github.io/ai-agent-skills-korean/stars/index.html)
+
+<!-- weekly-stars:end -->
+
 <a id="resources"></a>
 
 ## 자료 모음

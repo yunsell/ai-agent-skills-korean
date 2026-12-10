@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Weekly GitHub star rankings and past counts for the Agent Stack Brief catalog.">
+  <title>Weekly GitHub stars · Agent Stack Brief</title>
+  <link rel="stylesheet" href="../catalog/style.css">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#ranking">Skip to rankings</a>
+  <header class="masthead">
+    <a class="brand" href="https://github.com/yunsell/ai-agent-skills-korean/blob/main/README.en.md">Agent Stack Brief</a>
+    <nav class="routes" aria-label="Related pages">
+      <a href="../catalog/en.html">Catalog</a>
+      <a id="language" href="./index.html" lang="ko">한국어</a>
+    </nav>
+  </header>
+  <main id="ranking" tabindex="-1">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Weekly GitHub stars</h1>
+      <p>Track weekly star changes for the GitHub repositories in the catalog.</p>
+    </section>
+
+    <div class="report-bar">
+      <div>
+        <p id="status" role="status" aria-live="polite" aria-atomic="true">Loading star history…</p>
+        <p id="period" class="report-date" hidden></p>
+      </div>
+      <div id="week-control" hidden>
+        <label for="week">Collection week</label>
+        <select id="week"></select>
+      </div>
+    </div>
+    <p id="message" hidden></p>
+    <div id="error" role="alert" hidden>
+      <p>The star history could not be loaded.</p>
+      <button id="retry" type="button">Try again</button>
+      <p><a href="https://github.com/yunsell/ai-agent-skills-korean/blob/main/README.en.md#weekly-stars">Read the weekly summary on GitHub</a></p>
+    </div>
+    <table id="rankings" aria-label="Star rankings by repository" hidden>
+      <thead><tr>
+        <th scope="col">Rank</th>
+        <th scope="col">Repository</th>
+        <th scope="col" class="number">Weekly change</th>
+        <th scope="col" class="number">Total stars</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p id="coverage" class="report-date" hidden></p>
+    <noscript><p>Selecting past weeks requires JavaScript. <a href="https://github.com/yunsell/ai-agent-skills-korean/blob/main/README.en.md#weekly-stars">Read the weekly summary on GitHub</a></p></noscript>
+    <footer class="note">Weekly change is the difference between this count and the prior week’s count. A dash marks an unavailable comparison. Links to subfolders use the parent repository’s star count. <a href="https://docs.github.com/en/rest/repos/repos#get-a-repository">Data source</a></footer>
+  </main>
+</body>
+</html>
