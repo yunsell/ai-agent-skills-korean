@@ -20,7 +20,7 @@ Skills, MCP servers, harnesses, and practical tools for working with AI agents.
 
 ## Weekly GitHub stars
 
-Waiting for the first weekly count.
+**2026-12-10 KST** · 55 repositories counted. Weekly changes appear after two consecutive weekly counts.
 
 [Full rankings and past weeks](https://yunsell.github.io/ai-agent-skills-korean/stars/en.html)
 

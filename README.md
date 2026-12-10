@@ -20,7 +20,7 @@ AI 에이전트에 쓰는 스킬, MCP 서버, 하네스와 실무 도구를 모�
 
 ## 주간 GitHub 스타
 
-첫 주간 집계를 기다리고 있습니다.
+**2026-12-10 KST** · 저장소 55개 집계. 연속 두 주의 집계가 모이면 주간 순증을 표시합니다.
 
 [전체 순위와 지난 주 기록](https://yunsell.github.io/ai-agent-skills-korean/stars/index.html)
 

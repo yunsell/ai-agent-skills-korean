@@ -1,4 +1,288 @@
 {
   "schema": 1,
-  "snapshots": []
+  "snapshots": [
+    {
+      "collectedAt": "2026-12-10T12:29:10.347Z",
+      "repos": [
+        {
+          "id": 1158722119,
+          "name": "addyosmani/agent-skills",
+          "stars": 123890
+        },
+        {
+          "id": 638629097,
+          "name": "Aider-AI/aider",
+          "stars": 50417
+        },
+        {
+          "id": 1061953414,
+          "name": "anthropics/skills",
+          "stars": 206578
+        },
+        {
+          "id": 639835356,
+          "name": "assafelovic/gpt-researcher",
+          "stars": 31129
+        },
+        {
+          "id": 881458615,
+          "name": "browser-use/browser-use",
+          "stars": 123172
+        },
+        {
+          "id": 1054793726,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "stars": 63236
+        },
+        {
+          "id": 1144727401,
+          "name": "cisco-ai-defense/skill-scanner",
+          "stars": 2820
+        },
+        {
+          "id": 824874689,
+          "name": "cline/cline",
+          "stars": 72165
+        },
+        {
+          "id": 1113922795,
+          "name": "cloudflare/skills",
+          "stars": 3646
+        },
+        {
+          "id": 644686905,
+          "name": "continuedev/continue",
+          "stars": 36649
+        },
+        {
+          "id": 710601088,
+          "name": "crewAIInc/crewAI",
+          "stars": 61690
+        },
+        {
+          "id": 1032459340,
+          "name": "Fission-AI/OpenSpec",
+          "stars": 76833
+        },
+        {
+          "id": 1093380648,
+          "name": "getsentry/sentry-for-ai",
+          "stars": 286
+        },
+        {
+          "id": 1000362065,
+          "name": "github/awesome-copilot",
+          "stars": 41995
+        },
+        {
+          "id": 942771284,
+          "name": "github/github-mcp-server",
+          "stars": 35112
+        },
+        {
+          "id": 958830659,
+          "name": "google/adk-python",
+          "stars": 22615
+        },
+        {
+          "id": 1205137520,
+          "name": "google/agents-cli",
+          "stars": 6549
+        },
+        {
+          "id": 1110817322,
+          "name": "google/mcp",
+          "stars": 4765
+        },
+        {
+          "id": 1171026502,
+          "name": "googleworkspace/cli",
+          "stars": 32712
+        },
+        {
+          "id": 1177402105,
+          "name": "heygen-com/hyperframes",
+          "stars": 98189
+        },
+        {
+          "id": 898968194,
+          "name": "huggingface/smolagents",
+          "stars": 30751
+        },
+        {
+          "id": 1227520263,
+          "name": "KeWang0622/agent-zero-to-hero",
+          "stars": 57
+        },
+        {
+          "id": 1027384981,
+          "name": "langchain-ai/deepagents",
+          "stars": 31923
+        },
+        {
+          "id": 676672661,
+          "name": "langchain-ai/langgraph",
+          "stars": 46095
+        },
+        {
+          "id": 1148788086,
+          "name": "mattpocock/skills",
+          "stars": 344057
+        },
+        {
+          "id": 895508656,
+          "name": "microsoft/ai-agents-for-beginners",
+          "stars": 82712
+        },
+        {
+          "id": 1167823778,
+          "name": "microsoft/azure-skills",
+          "stars": 1705
+        },
+        {
+          "id": 978331188,
+          "name": "microsoft/magentic-ui",
+          "stars": 10139
+        },
+        {
+          "id": 888092115,
+          "name": "microsoft/markitdown",
+          "stars": 200705
+        },
+        {
+          "id": 273562379,
+          "name": "microsoft/playwright-cli",
+          "stars": 15780
+        },
+        {
+          "id": 952688112,
+          "name": "microsoft/playwright-mcp",
+          "stars": 40865
+        },
+        {
+          "id": 1164477708,
+          "name": "mksglu/context-mode",
+          "stars": 35663
+        },
+        {
+          "id": 1147398054,
+          "name": "modelcontextprotocol/ext-skills",
+          "stars": 879
+        },
+        {
+          "id": 890668799,
+          "name": "modelcontextprotocol/servers",
+          "stars": 92711
+        },
+        {
+          "id": 1173106789,
+          "name": "momentic-ai/skills",
+          "stars": 19
+        },
+        {
+          "id": 1120349776,
+          "name": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+          "stars": 18510
+        },
+        {
+          "id": 1138578572,
+          "name": "neondatabase/agent-skills",
+          "stars": 122
+        },
+        {
+          "id": 1167034425,
+          "name": "NVIDIA/skills",
+          "stars": 4415
+        },
+        {
+          "id": 1073224795,
+          "name": "obra/superpowers",
+          "stars": 335779
+        },
+        {
+          "id": 965415649,
+          "name": "openai/codex",
+          "stars": 137844
+        },
+        {
+          "id": 946380199,
+          "name": "openai/openai-agents-python",
+          "stars": 31134
+        },
+        {
+          "id": 1103643573,
+          "name": "openai/skills",
+          "stars": 29422
+        },
+        {
+          "id": 771302083,
+          "name": "OpenHands/OpenHands",
+          "stars": 95276
+        },
+        {
+          "id": 1097346685,
+          "name": "pbakaus/impeccable",
+          "stars": 124811
+        },
+        {
+          "id": 946214670,
+          "name": "perplexityai/modelcontextprotocol",
+          "stars": 2691
+        },
+        {
+          "id": 1140468701,
+          "name": "prisma/skills",
+          "stars": 84
+        },
+        {
+          "id": 633927609,
+          "name": "promptfoo/promptfoo",
+          "stars": 28225
+        },
+        {
+          "id": 818331198,
+          "name": "pydantic/pydantic-ai",
+          "stars": 21629
+        },
+        {
+          "id": 1137388347,
+          "name": "remotion-dev/skills",
+          "stars": 9092
+        },
+        {
+          "id": 1135501937,
+          "name": "supabase/agent-skills",
+          "stars": 3223
+        },
+        {
+          "id": 955620917,
+          "name": "upstash/context7",
+          "stars": 66204
+        },
+        {
+          "id": 1132001614,
+          "name": "vercel-labs/agent-browser",
+          "stars": 56026
+        },
+        {
+          "id": 1112540808,
+          "name": "vercel-labs/agent-skills",
+          "stars": 35761
+        },
+        {
+          "id": 1134543109,
+          "name": "vercel-labs/skills",
+          "stars": 43065
+        },
+        {
+          "id": 644461337,
+          "name": "vercel/ai",
+          "stars": 28485
+        }
+      ],
+      "unavailable": [
+        "openartifactsai/open-artifacts"
+      ]
+    }
+  ]
 }
